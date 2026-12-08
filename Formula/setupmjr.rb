@@ -5,23 +5,23 @@
 class Setupmjr < Formula
   desc "Cross-platform setup utility"
   homepage "https://github.com/MiguelRodo/setupmjr"
-  version "0.12.2"
+  version "0.12.3"
   license "MIT"
 
   depends_on "MiguelRodo/tap/repos"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MiguelRodo/setupmjr/releases/download/v0.12.2/setupmjr_0.12.2_darwin_amd64.tar.gz"
-      sha256 "0152c0f7f67a79aa50b303a986ddaddb5ae183807060f2ad72bb7e15959dbb8b"
+      url "https://github.com/MiguelRodo/setupmjr/releases/download/v0.12.3/setupmjr_0.12.3_darwin_amd64.tar.gz"
+      sha256 "36768f1915d7b234a8ea72c04bcd0ac6e41b3d2d463fd43f06c9249fee5d83bd"
 
       define_method(:install) do
         bin.install "setupmjr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MiguelRodo/setupmjr/releases/download/v0.12.2/setupmjr_0.12.2_darwin_arm64.tar.gz"
-      sha256 "65400301a053b5cd0866409d0110b794f700110e8322a4dcbc8b2b8bb24d4300"
+      url "https://github.com/MiguelRodo/setupmjr/releases/download/v0.12.3/setupmjr_0.12.3_darwin_arm64.tar.gz"
+      sha256 "f5855796510922ff35e1d07606e3f7bcbfc12f6b3c2586fc90be87486e4ae247"
 
       define_method(:install) do
         bin.install "setupmjr"
@@ -31,15 +31,15 @@ class Setupmjr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MiguelRodo/setupmjr/releases/download/v0.12.2/setupmjr_0.12.2_linux_amd64.tar.gz"
-      sha256 "9b4367d18d7b8a00d0aefbe97c7767fa41ca35fb435955ebaaa7eba1de483e27"
+      url "https://github.com/MiguelRodo/setupmjr/releases/download/v0.12.3/setupmjr_0.12.3_linux_amd64.tar.gz"
+      sha256 "36028d81941bf8a393ba434d315a597f7e7c90f13a2c42e47a0df1c01807bcab"
       define_method(:install) do
         bin.install "setupmjr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MiguelRodo/setupmjr/releases/download/v0.12.2/setupmjr_0.12.2_linux_arm64.tar.gz"
-      sha256 "14407a2272151ffee8e1f7c304b3d5dae231886a116ddaaf9ac9aa6358ebc8ae"
+      url "https://github.com/MiguelRodo/setupmjr/releases/download/v0.12.3/setupmjr_0.12.3_linux_arm64.tar.gz"
+      sha256 "64622ced99957ac5bef81b5763b1112a48f03e82537d1b7de38164d2dd28e674"
       define_method(:install) do
         bin.install "setupmjr"
       end
