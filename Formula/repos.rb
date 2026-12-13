@@ -5,21 +5,21 @@
 class Repos < Formula
   desc "Cross-platform CLI for managing multiple related Git repositories as a unified workspace"
   homepage "https://github.com/MiguelRodo/repos"
-  version "2.10.0"
+  version "2.11.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MiguelRodo/repos/releases/download/v2.10.0/repos_2.10.0_darwin_amd64.tar.gz"
-      sha256 "69dc81badcdbbf45a9fe1cbec5675c622cf84912b4202bf5c75c764c972e4adb"
+      url "https://github.com/MiguelRodo/repos/releases/download/v2.11.0/repos_2.11.0_darwin_amd64.tar.gz"
+      sha256 "820539029f806af8b4a3ea4823b3883504e3cef581fce8bac29ef3b0d55b20d6"
 
       define_method(:install) do
         bin.install "repos"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MiguelRodo/repos/releases/download/v2.10.0/repos_2.10.0_darwin_arm64.tar.gz"
-      sha256 "22168010f6664c2b370cd53798462cfe33ebb5060afe283c93dc25cb6a72b094"
+      url "https://github.com/MiguelRodo/repos/releases/download/v2.11.0/repos_2.11.0_darwin_arm64.tar.gz"
+      sha256 "b1467c8b906bc55206cf9a6766d374d19f5037c8e13c81c20d8d141aacbd1204"
 
       define_method(:install) do
         bin.install "repos"
@@ -29,15 +29,15 @@ class Repos < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MiguelRodo/repos/releases/download/v2.10.0/repos_2.10.0_linux_amd64.tar.gz"
-      sha256 "162c621aed4756a7bbdbc65a8d7bdafbd4f5202e7ee134471d3aab84b558348b"
+      url "https://github.com/MiguelRodo/repos/releases/download/v2.11.0/repos_2.11.0_linux_amd64.tar.gz"
+      sha256 "b6977a7ee4b80ce26a1d25cca54a28bfae33bdb8ba955d9ac49f4720b073479e"
       define_method(:install) do
         bin.install "repos"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MiguelRodo/repos/releases/download/v2.10.0/repos_2.10.0_linux_arm64.tar.gz"
-      sha256 "0accf5e6098962cfdce92dfcceeee3e387399b283f64d5b24c4cf14e6d20add8"
+      url "https://github.com/MiguelRodo/repos/releases/download/v2.11.0/repos_2.11.0_linux_arm64.tar.gz"
+      sha256 "1af2111e607763d3c12faa3dcae40f9d8a7982b8c17cdcf654d80542ac1f7554"
       define_method(:install) do
         bin.install "repos"
       end
